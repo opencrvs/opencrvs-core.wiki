@@ -23,3 +23,6 @@ Cmd.run(authApi.submitStepOne, {
   args: [action.payload]
 })
 ```
+
+### Testing
+No need for should in it('should do something'. You just end up repeating it in every test case and the assumption always it that it should work. Use it('does something' instead. As a nice bonus, you'll get a human readable list of the app's functionality as a test output.
