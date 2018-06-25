@@ -7,7 +7,7 @@
 Refer directly to api methods from reducers calling `Cmd.*` methods. Calling action creators that then again call api clients creates indirection and makes the code harder to follow.
 
 ```js
-// bad  👇
+// bad    👇
 Cmd.run(actions.submitStepOne, {
   successActionCreator: actions.submitStepOneSuccess,
   failActionCreator: actions.submitStepOneFailed,
