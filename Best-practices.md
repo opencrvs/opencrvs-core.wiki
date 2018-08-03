@@ -34,7 +34,7 @@ Cmd.run(authApi.submitStepOne, {
   - Redundant tests cause more harm than do good. Consider the amount of work required to maintain the tests. 
     - For example: in our case action creators are fairly trivial, mostly just returning hard coded values. No need to test these
 
-- **Ties into 2 previous points:** What's the highest abstraction / largest unit tests are good to write for. Can we treat the whole app as one "unit", test a user journey in a unit test fashion thus reaching maximum coverage?
+- **Ties into 2 previous points:** What's the highest abstraction / largest unit of code we can test? Can we treat the whole app as one "unit", test a user journey in a unit test fashion thus reaching maximum coverage?
 - How do I write a clear description of what my test is doing?
 
 
