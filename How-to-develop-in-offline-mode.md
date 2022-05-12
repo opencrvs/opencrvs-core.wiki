@@ -69,10 +69,12 @@ Now take a look at which JS files our app loads in dev mode and replace the js f
 Our offline caching uses the revisions to detect if a file needs to be reloaded. You can keep them as is, but remember that the only way to get your browser to reload them is by clearing the cached workbox files from IndexedDB and unregistering the service worker.
 
 <img width="1183" alt="image" src="https://user-images.githubusercontent.com/1206987/168049320-586b964f-a2d6-48cd-bcc1-730c354d5889.png">
+
 _Clear these items from IndexedDB after you make code changes_
 
 <img width="939" alt="image" src="https://user-images.githubusercontent.com/1206987/168049187-1a653dfe-7078-4c72-acce-aa9e3982c25a.png">
-After that, unregister the service worker (top-right corner)
+
+_After that, unregister the service worker (top-right corner)_
 
 
 Now you should be all set 😊
