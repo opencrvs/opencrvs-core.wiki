@@ -1,3 +1,37 @@
+# No logs in Observability -> Stream
+
+The logging pipeline consists of
+
+- `Docker Swarm` - configured to send logs to Logstash
+- `Logstash` - receiving logs and writing them to Elasticsearch
+- `Elasticsearch` - storing log entries and deleting entries older than 7 days
+- `Kibana` - reading logs from Elasticsearch and showing them in the stream view
+
+There are many reasons why you wouldn't see logs including
+### 1. Logstash crashed and Docker Swarm not reconnecting automatically. Check logstash logs by running
+
+`docker service logs opencrvs_logstash`
+
+If you see this at the end of the logfile
+
+```
+SIGTERM received. Shutting down.
+Pipeline terminated {"pipeline.id"=>".monitoring-logstash"}
+Pipeline terminated {"pipeline.id"=>"main"}
+Logstash shut down.
+```
+
+You can safely assume Logstash did crash. In most cases, this is because it lost connection to Elasticsearch.
+
+### 2. Elasticsearch is not accepting connections. This might be for instance because the disk is full. Check `docker service opencrvs_elasticsearch` for more information.
+
+Once you've identified and fixed the root cause of the issue, you need to either redeploy or restart all services in the stack again. You can do this by running 
+
+```
+docker service ls --format '{{.Name}}' | xargs -n1 docker service update --force
+```
+
+
 # Kibana APM not listing any services
 
 
