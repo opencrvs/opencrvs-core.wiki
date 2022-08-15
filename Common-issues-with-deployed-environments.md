@@ -24,7 +24,9 @@ Logstash shut down.
 
 You can safely assume Logstash did crash. In most cases, this is because it lost connection to Elasticsearch.
 
-### 2. Elasticsearch is not accepting connections. This might be for instance because the disk is full. Check `docker service opencrvs_elasticsearch` for more information.
+### 2. Elasticsearch is not accepting connections. This might be for instance because the disk is full
+
+Check `docker service opencrvs_elasticsearch` for more information.
 
 Once you've identified and fixed the root cause of the issue, you need to either redeploy or restart all services in the stack again. You can do this by running 
 
