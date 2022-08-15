@@ -8,9 +8,10 @@ The logging pipeline consists of
 - `Kibana` - reading logs from Elasticsearch and showing them in the stream view
 
 There are many reasons why you wouldn't see logs including
-### 1. Logstash crashed and Docker Swarm not reconnecting automatically. Check logstash logs by running
 
-`docker service logs opencrvs_logstash`
+### 1. Logstash crashed and Docker Swarm not reconnecting automatically. 
+
+Check logstash logs by running `docker service logs opencrvs_logstash`
 
 If you see this at the end of the logfile
 
