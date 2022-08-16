@@ -30,6 +30,8 @@ This might be for instance because the disk is full
 
 Check `docker service opencrvs_elasticsearch` for more information. `high disk watermark [90%] exceeded on` is a sign you're running low on disk space.
 
+If the disk is indeed full, it's worth navigating to `Stack Management -> Index Management`. No rotating index should be stored more than 7 days, so if you see tens of pages in this view, something must be wrong.
+
 Once you've identified and fixed the root cause of the issue, you need to either redeploy or restart all services in the stack again. You can do this by running 
 
 ```
