@@ -78,3 +78,36 @@ _After that, unregister the service worker (top-right corner)_
 
 
 Now you should be all set 😊
+
+
+----------------------------------------------------------current workaround after vite-------------------------------------
+
+1. In `packages/client/src/registerServiceWorker.ts`, replace the following condition with `true`.
+
+```diff
+  if (
+-    (process.env.NODE_ENV === 'production' || !isLocalhost) &&
+-    'serviceWorker' in navigator &&
+-    // @ts-ignore
+-    !window.Cypress // This disables the service workder for our e2e tests
++    true
+  ) { 
+
+```
+
+2. Go to packages/client and change the package.json like this - 
+```diff
+  
+-    "start": "vite --port=3000",
++    "start": "vite build --watch",
+
+```
+3. Run yarn dev from from the root of the folder
+
+4. After the client has been built, go to package/client again and run `yarn gen:sw` and after that `yarn start:prod`
+
+5. _After that, unregister the service worker (top-right corner)_
+
+<img width="939" alt="image" src="https://user-images.githubusercontent.com/1206987/168049187-1a653dfe-7078-4c72-acce-aa9e3982c25a.png">
+
+
