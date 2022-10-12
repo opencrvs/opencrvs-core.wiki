@@ -102,7 +102,7 @@ Now you should be all set 😊
 +    "start": "vite build --watch",
 
 ```
-3. Run yarn dev from from the root of the folder
+3. Run `yarn dev` from from the root of the folder
 
 4. After the client has been built, go to package/client again and run `yarn gen:sw` and after that `yarn start:prod`
 
@@ -111,3 +111,4 @@ Now you should be all set 😊
 <img width="939" alt="image" src="https://user-images.githubusercontent.com/1206987/168049187-1a653dfe-7078-4c72-acce-aa9e3982c25a.png">
 
 
+Now you should be all set 😊
