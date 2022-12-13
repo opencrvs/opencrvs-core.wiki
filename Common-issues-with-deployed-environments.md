@@ -57,4 +57,12 @@ DELETE /*apm
 
 🚨 Notice that this will delete all collected APM data
 
+# Service not starting
 
+## network sandbox join failed
+
+```
+network sandbox join failed: subnet sandbox join failed for "10.0.11.0/24": error creating vxlan interface: file exists
+```
+
+Root cause and solution explained [here](https://github.com/moby/libnetwork/issues/562#issuecomment-1155015141).
