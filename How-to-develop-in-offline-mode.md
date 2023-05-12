@@ -99,7 +99,7 @@ Now you should be all set 😊
 ```diff
   
 -    "start": "vite --port=3000",
-+    "start": "vite build --watch",
++    "start": "NODE_OPTIONS=--max_old_space_size=8000 vite build --watch",
 
 ```
 3. Run `yarn dev` from from the root of the folder
