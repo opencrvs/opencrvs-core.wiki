@@ -1,4 +1,4 @@
-If you want to use the development environment offline, you need to follow these steps:
+If you want to use the development environment offline, you need to do this:
 
 1. In `packages/client/vite.config.js`, replace the following condition with `true`.
 
