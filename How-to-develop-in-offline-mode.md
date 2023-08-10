@@ -9,6 +9,8 @@ If you want to use the development environment offline, you need to do this:
         type: 'module',
         navigateFallback: 'index.html'
       }
+
+
     devOptions: {
 +       enabled: true,
         type: 'module',
