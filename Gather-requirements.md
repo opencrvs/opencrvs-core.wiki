@@ -18,6 +18,7 @@ These files are Excel templates that contain Smoke Test Cases and a QA Backlog E
 
 ### Technical
 
-These files contain all the documentation you need to technically monitor and maintain your OpenCRVS instance.  This information is also available [here](https://documentation.opencrvs.org/setup/6.-go-live) & [here](https://documentation.opencrvs.org/setup/7.-monitoring).
+These files contain all the documentation you need to technically monitor and maintain your OpenCRVS instance.  
 
-[3. Technical-20240223T173250Z-001.zip](https://github.com/opencrvs/opencrvs-core/files/14388337/3.Technical-20240223T173250Z-001.zip)
+[3. Technical-20241114T174805Z-001.zip](https://github.com/user-attachments/files/17754379/3.Technical-20241114T174805Z-001.zip)
+
